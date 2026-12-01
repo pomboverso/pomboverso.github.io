@@ -1,5 +1,8 @@
 import fs from 'fs'
-import * as cheerio from 'cheerio'
+
+// Matches <lom-navbar ...><nn-caja ...>...</nn-caja></lom-navbar>
+const NAVBAR_BLOCK =
+  /(<lom-navbar\b[^>]*>\s*)<nn-caja\b[\s\S]*<\/nn-caja>(\s*<\/lom-navbar>)/
 
 export default function () {
   const htmlFiles = [
@@ -43,14 +46,19 @@ export default function () {
       .readFileSync(INSERT_FILE, 'utf8')
       .trim()
 
-    // load html
-    const $ = cheerio.load(html, { xmlMode: false })
+    // replace navbar: the <nn-caja> block inside <lom-navbar>
+    if (!NAVBAR_BLOCK.test(html)) {
+      throw new Error(`Navbar not found in ${SOURCE_FILE}`)
+    }
 
-    // replace navbar
-    $('lom-navbar nn-caja').replaceWith(navbar)
+    // a function keeps any "$" in the navbar literal
+    const output = html.replace(
+      NAVBAR_BLOCK,
+      (_, open, close) => open + navbar + close
+    )
 
     // save file
-    fs.writeFileSync(SOURCE_FILE, $.html())
+    fs.writeFileSync(SOURCE_FILE, output)
   })
 
   console.log('✔ Navbar replaced')

@@ -6,10 +6,5 @@
   "type": "module",
   "author": "Pombo",
   "license": "GPL-3.0-only",
-  "devDependencies": {
-    "@types/node": "^26.1.1",
-    "cheerio": "^1.2.0",
-    "dayjs": "^1.11.13"
-  },
   "scripts": {}
 }

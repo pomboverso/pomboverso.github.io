@@ -9,7 +9,8 @@
 
 import fs from 'fs'
 import path from 'path'
-import dayjs from 'dayjs'
+// Local copy of dayjs 1.11.23 (MIT, see ../vendor/dayjs.LICENSE)
+import dayjs from '../vendor/dayjs.min.cjs'
 import getServerName from '../utils/getServerName.mjs'
 
 // CONFIG
