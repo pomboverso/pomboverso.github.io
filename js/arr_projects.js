@@ -167,9 +167,9 @@ export default [
     preview:
       'https://raw.githubusercontent.com/rama-io/txori/main/docs/img/txori_header_1280x630.svg',
     screenshots: [
-      'https://raw.githubusercontent.com/rama-io/tui/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png',
-      'https://raw.githubusercontent.com/rama-io/tui/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png',
-      'https://raw.githubusercontent.com/rama-io/tui/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png',
+      'https://raw.githubusercontent.com/rama-io/txori/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png',
+      'https://raw.githubusercontent.com/rama-io/txori/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png',
+      'https://raw.githubusercontent.com/rama-io/txori/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png',
     ],
     tags: [skill.kotlin],
     description: [
