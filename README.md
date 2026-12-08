@@ -1,24 +1,7 @@
 # Pomboverso
 
-## Update github data
+## Run server
 
 ```
-node .
-```
-
-## Tests
-
-Install Playwright dependencies:
-```
-npx playwright install
-```
-
-Run tests:
-```
-npx playwright test
-```
-
-Generate new test:
-```
-npx playwright codegen
+npx serve .
 ```
