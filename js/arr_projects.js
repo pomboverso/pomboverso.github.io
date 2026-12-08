@@ -263,7 +263,7 @@ export default [
     preview: 'img/rama.jxl',
     tags: [skill.webComponents, skill.css, skill.js],
     description: [
-      '[p](Small, focused Android apps built for speed and simplicity. No bloat, no tracking, no nonsense, just software that works.)',
+      '[p](Small, focused Android apps built for speed and simplicity. No bloat, no tracking, just software that works.)',
     ],
     link: {
       web: 'https://rama-io.github.io',
