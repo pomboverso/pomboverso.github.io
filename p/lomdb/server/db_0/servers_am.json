@@ -8856,6 +8856,19 @@
     },
     {
       "ip": "",
+      "port": "12331",
+      "id": "2327",
+      "name": "AMER-1327",
+      "opentime": 1797221220,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX1/67gRq1KnW9E90H0tIENL7gs0rsoQ1g0NDk8InalwCZXRmIBOH0rmG"
+    },
+    {
+      "ip": "",
       "port": "12333",
       "id": "2286",
       "name": "AMER-1286",
@@ -20717,7 +20730,7 @@
       "name": "AMER-1322",
       "opentime": 1796789220,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
@@ -23252,7 +23265,7 @@
       "name": "AMER-1323",
       "opentime": 1796875620,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
@@ -23374,6 +23387,19 @@
       "tip": "",
       "merge_id": "0",
       "game_server": "U2FsdGVkX1/5+6yi1C0W2jpJwUdJBcJx4Y0fYu/tD5LzRNSivVOlsF3ZS4cvnkrr"
+    },
+    {
+      "ip": "",
+      "port": "12763",
+      "id": "2328",
+      "name": "AMER-1328",
+      "opentime": 1797307620,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX1/1JqIFGaVYN35U287hNmk4OzifNGsLAuaq47rNmdY4uZueVp2DjpBc"
     },
     {
       "ip": "",
