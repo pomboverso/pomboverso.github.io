@@ -7691,7 +7691,7 @@
       "name": "MUSH-888",
       "opentime": 1796940420,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
@@ -9828,6 +9828,19 @@
       "tip": "",
       "merge_id": "0",
       "game_server": "U2FsdGVkX1+Bp2jgDsp3uNAUBMqTl4rraghcpPH0wQd80+MlFz+lJHg1UP01af9g"
+    },
+    {
+      "ip": "",
+      "port": "12282",
+      "id": "42747",
+      "name": "RU-747",
+      "opentime": 1797372420,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX1/QgWogbqZc36BdJtijthFgq18Q45mnoPDaAki7i4ARDhIoqV/2aESM"
     },
     {
       "ip": "",
@@ -16263,6 +16276,19 @@
       "tip": "",
       "merge_id": "0",
       "game_server": "U2FsdGVkX196ildShB73jcyqFjBz10Jd/Nj4Sms7NlrFr7svkfmrqNpRaUL+Cmfc"
+    },
+    {
+      "ip": "",
+      "port": "12486",
+      "id": "30893",
+      "name": "MUSH-893",
+      "opentime": 1797372420,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX19rugoORcUkaoa4mKn4PBDsawiJucu19zQ4ckAfUEwC7upXgaTvFd2R"
     },
     {
       "ip": "",
