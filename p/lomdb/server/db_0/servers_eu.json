@@ -2400,7 +2400,7 @@
       "name": "RU-749",
       "opentime": 1797718020,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
@@ -6890,6 +6890,19 @@
       "tip": "",
       "merge_id": "0",
       "game_server": "U2FsdGVkX1/8qG59qXaeBADjzHE5VXaMOcVm9KWZdaa3FmcCKmVr5aMvQ7ks3FtV"
+    },
+    {
+      "ip": "",
+      "port": "12161",
+      "id": "30902",
+      "name": "MUSH-902",
+      "opentime": 1798150020,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX1/o6RggMXA8SWiXvHqgLXNRrufw15iZXpAo0meSqeVx4VC5o9bot6HK"
     },
     {
       "ip": "",
@@ -17532,7 +17545,7 @@
       "name": "MUSH-897",
       "opentime": 1797718020,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
