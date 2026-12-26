@@ -6906,6 +6906,19 @@
     },
     {
       "ip": "",
+      "port": "12161",
+      "id": "30903",
+      "name": "MUSH-903",
+      "opentime": 1798236420,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX18wXmJoYS1bWWjVCsMhLP4EVFKblge1wmkelulswSDd8c3/RcOwJYfy"
+    },
+    {
+      "ip": "",
       "port": "12162",
       "id": "30332",
       "name": "MUSH-332",
@@ -17592,6 +17605,19 @@
     },
     {
       "ip": "",
+      "port": "12586",
+      "id": "42752",
+      "name": "RU-752",
+      "opentime": 1798236420,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX18F4pi4SIF1qYRu5RxbtJuyx/3+PmmqUUFEcH8znqv5hz2ScHhstGen"
+    },
+    {
+      "ip": "",
       "port": "12591",
       "id": "30814",
       "name": "MUSH-814",
@@ -21978,7 +22004,7 @@
       "name": "MUSH-898",
       "opentime": 1797804420,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
