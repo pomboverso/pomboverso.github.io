@@ -10863,7 +10863,7 @@
       "name": "AMER-1337",
       "opentime": 1798085220,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
@@ -20670,6 +20670,19 @@
       "tip": "",
       "merge_id": "2201",
       "game_server": "U2FsdGVkX19L97fSSMFaEIB4EezbCRulSXMdeMyq9b1DkSxin9DjcZDvs9IXnlZw"
+    },
+    {
+      "ip": "",
+      "port": "12652",
+      "id": "2342",
+      "name": "AMER-1342",
+      "opentime": 1798517220,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX1+/nxhSr8v8wem/5f1F0yu8xbPlo4rx3Qh/RY3N5q7N9furWVc6qwYl"
     },
     {
       "ip": "",
