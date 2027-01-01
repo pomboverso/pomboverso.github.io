@@ -10871,6 +10871,19 @@
     },
     {
       "ip": "",
+      "port": "12316",
+      "id": "2345",
+      "name": "AMER-1345",
+      "opentime": 1798776420,
+      "type": "0",
+      "state": 1,
+      "bgp_addr": [],
+      "tip": "",
+      "merge_id": "0",
+      "game_server": "U2FsdGVkX1+p03x960Z8wTqxXjxuNzetA1woe1KybNBhoVjfQby84z7wUQgyig3U"
+    },
+    {
+      "ip": "",
       "port": "12320",
       "id": "2337",
       "name": "AMER-1337",
@@ -20717,7 +20730,7 @@
       "name": "AMER-1340",
       "opentime": 1798344420,
       "type": "0",
-      "state": 1,
+      "state": 2,
       "bgp_addr": [],
       "tip": "",
       "merge_id": "0",
